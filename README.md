@@ -715,3 +715,31 @@ def main(page: ft.Page):
 
 ft.app(target=main)
 ```
+### Bibliografia
+# Bibliografía
+
+- Oracle. (2023). *The Java Tutorials – Creating a GUI With Swing*. https://docs.oracle.com/javase/tutorial/uiswing/
+
+- Pressman, R. S., & Maxim, B. R. (2015). *Ingeniería del software: Un enfoque práctico* (8.ª ed.). McGraw-Hill Education.
+
+- Sommerville, I. (2016). *Ingeniería del software* (10.ª ed.). Pearson Educación.
+
+- Python Software Foundation. (2024). *Tkinter — Python interface to Tcl/Tk*. https://docs.python.org/3/library/tkinter.html
+
+- Python Software Foundation. (2024). *GUI Programming in Python*. https://wiki.python.org/moin/GuiProgramming
+
+- Flet. (2024). *Flet Documentation*. https://flet.dev/docs/
+
+- W3Schools. (2024). *Python GUI Programming (Tkinter)*. https://www.w3schools.com/python/python_gui_simple.asp
+
+- GeeksforGeeks. (2024). *Python GUI – Tkinter*. https://www.geeksforgeeks.org/python-gui-tkinter/
+
+- IBM. (2023). *User Interface Design Basics*. https://www.ibm.com/docs/en/engineering-lifecycle-management-suite/lifecycle-optimization-workbench/6.0.5?topic=design-user-interface-basics
+
+- Nielsen, J. (2020). *10 Usability Heuristics for User Interface Design*. Nielsen Norman Group. https://www.nngroup.com/articles/ten-usability-heuristics/
+
+- Microsoft. (2023). *Event-driven programming concepts*. https://learn.microsoft.com/en-us/dotnet/standard/events/
+
+- TutorialsPoint. (2024). *Event Handling in Programming*. https://www.tutorialspoint.com/event-handling-in-programming
+
+- Silberschatz, A., Galvin, P. B., & Gagne, G. (2018). *Operating System Concepts* (10th ed.). Wiley.
